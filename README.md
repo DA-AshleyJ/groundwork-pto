@@ -1,5 +1,7 @@
 # Groundwork PTO
 
+[Full VirusTotal report](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/VIRUSTOTAL-RESULTS.md)
+
 Windows power take-off controls for the [UK Aggregate Tipper](https://github.com/DA-AshleyJ/groundwork-uk-aggregate-tipper). Raise, hold and lower the bed, control engine revs and display the PTO panel. The default PTO toggle is Numpad 0 or P. Numpad 8 raises, 5 holds and 2 lowers.
 
 [Download the launcher PTO package](https://raw.githubusercontent.com/DA-AshleyJ/groundwork-mod-launcher/main/downloads/groundwork-pto.gwsmod) · [Installation and configuration](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md#configure-the-pto-panel)
