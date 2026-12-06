@@ -1,6 +1,6 @@
 # Groundwork PTO
 
-On Steam 0.1.4.10, install the [encrypted PTO package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-5/groundwork-pto.gwsmod) using the current launcher and the release key from the author. The launcher selects its 0.1.4.10 PTO runtime and exposes supported controls through Equipment.
+On Steam 0.1.4.10, install the [encrypted PTO package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/groundwork-pto.gwsmod) using [Launcher Preview 6 or newer](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest), which includes the release key. The launcher selects its 0.1.4.10 PTO runtime and exposes supported controls through Equipment.
 
 [Full VirusTotal report](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/VIRUSTOTAL-RESULTS.md)
 
