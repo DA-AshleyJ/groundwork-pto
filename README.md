@@ -1,8 +1,10 @@
 # Groundwork PTO
 
+On Steam 0.1.4.10, install the [encrypted PTO package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-5/groundwork-pto.gwsmod) using the current launcher and the release key from the author. The launcher selects its 0.1.4.10 PTO runtime and exposes supported controls through Equipment.
+
 [Full VirusTotal report](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/VIRUSTOTAL-RESULTS.md)
 
-Windows power take-off controls for the [UK Aggregate Tipper](https://github.com/DA-AshleyJ/groundwork-uk-aggregate-tipper). Raise, hold and lower the bed, control engine revs and display the PTO panel. The default PTO toggle is Numpad 0 or P. Numpad 8 raises, 5 holds and 2 lowers.
+The legacy standalone controls for the [UK Aggregate Tipper](https://github.com/DA-AshleyJ/groundwork-uk-aggregate-tipper) use Numpad 0 or P for PTO, Numpad 8 to raise, 5 to hold and 2 to lower.
 
 [Download the launcher PTO package](https://raw.githubusercontent.com/DA-AshleyJ/groundwork-mod-launcher/main/downloads/groundwork-pto.gwsmod) · [Installation and configuration](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md#configure-the-pto-panel)
 
@@ -10,7 +12,14 @@ Windows power take-off controls for the [UK Aggregate Tipper](https://github.com
 
 ## Build from source
 
-Open an x64 Visual Studio Developer Command Prompt and run `src\build.cmd`. This builds the standalone-profile DLL at `src\build\GroundworkTipperPTO.dll`. This source snapshot comes from [launcher commit c10379a](https://github.com/DA-AshleyJ/groundwork-mod-launcher/tree/c10379a5a11de1760c302bacf844fbe5c04f711c/Vehicle%20Mod%20Loader/NativePTO). Matching the historical release DLLs byte for byte has not been established.
+For Steam 0.1.4.10, open an x64 Visual Studio Developer Command Prompt and run the following from the repository root. The resulting `GroundworkPTO.dll` is the shared module for the launcher runtime. [Preview 5 launcher source](https://github.com/DA-AshleyJ/groundwork-mod-launcher/tree/a0e89a6f36a5114e307295b15a7df6405b7e081e/Vehicle%20Mod%20Loader/NativePTO)
+
+```powershell
+New-Item -ItemType Directory -Path .\build -Force
+.\src\steam-0.1.4.10\build_groundwork_pto.cmd .\build - 0.1.4.10
+```
+
+For the legacy standalone profile, run `src\build.cmd`. It builds `src\build\GroundworkTipperPTO.dll` from the [historical launcher source](https://github.com/DA-AshleyJ/groundwork-mod-launcher/tree/c10379a5a11de1760c302bacf844fbe5c04f711c/Vehicle%20Mod%20Loader/NativePTO).
 
 The [input code](src/tipper_pto.c#L361) registers a Windows message hook on the game's input thread to handle PTO key bindings and panel updates. [Default configuration](src/Tipper%20PTO.ini)
 
@@ -26,3 +35,8 @@ Snapshot from 1 December 2026. Both launcher PTO packages contain the same DLL, 
 | Configurable PTO package | [0/66](https://www.virustotal.com/gui/file/d20c8c964811de1239af2b2273a5ef43fef4cc7e3038377f0459010b624d307f) | |
 
 To identify a downloaded DLL, extract it from its archive and run `Get-FileHash -Algorithm SHA256 -LiteralPath .\GroundworkTipperPTO.dll`. Compare the hash to the linked VirusTotal report. Vendor verdicts are pending.
+
+## Credits
+
+- PTO integration and panel by Ashley and the Groundwork Mod Launcher contributors. [Launcher source history](https://github.com/DA-AshleyJ/groundwork-mod-launcher/graphs/contributors)
+- Groundwork Simulator by XYZ STUDIO. [Steam listing](https://store.steampowered.com/app/5306540/Groundwork_Simulator/)
