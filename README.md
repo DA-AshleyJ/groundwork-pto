@@ -59,6 +59,12 @@ Historical snapshot from 1 December 2026. These hashes apply only to the files s
 
 To identify a downloaded DLL, extract it from its archive and run `Get-FileHash -Algorithm SHA256 -LiteralPath .\GroundworkTipperPTO.dll`. Compare the hash to the linked VirusTotal report. Vendor verdicts are pending.
 
+## Preview 38 download
+
+[Download Groundwork PTO 0.10.0](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/groundwork-pto.gwsmod) · [Fleet setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/Groundwork-Mod-Launcher-Fleet-Setup.exe) · [Release notes and outstanding checks](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/tag/launcher-preview-38)
+
+Package SHA-256 `82b6f4011f9cc235832645fcbaf8b9f559b450dd124d435bf95100523123acee`
+
 ## Credits
 
 - PTO integration and panel by Ashley and the Groundwork Mod Launcher contributors. [Launcher source history](https://github.com/DA-AshleyJ/groundwork-mod-launcher/graphs/contributors)
